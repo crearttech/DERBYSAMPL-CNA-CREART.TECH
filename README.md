@@ -95,7 +95,6 @@ Resumen (versiones probadas; las más nuevas pueden no funcionar):
 - Rodrigo Aguilar
 
 **Equipo de mediación del CNA**
-- Javier Beltrán
 
 **Crearttech** — Bogotá, Colombia, 2026
 
