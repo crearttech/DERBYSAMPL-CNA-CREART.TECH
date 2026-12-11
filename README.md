@@ -4,7 +4,7 @@
 
 DERBYSAMPL es un dispositivo de audio portátil que permite grabar, reproducir, sobreponer capas (overdub) y manipular loops en tiempo real con efectos y control visual mediante pantalla TFT.
 
-Proyecto desarrollado por **Crearttech** y entregado al **CNA Centro Nacional de las Artes Delia Zapata Olivella** en Bogotá, Colombia.
+Proyecto desarrollado por **Creart.Tech** y entregado al **CNA Centro Nacional de las Artes Delia Zapata Olivella** en Bogotá, Colombia.
 
 ---
 
@@ -30,7 +30,7 @@ Proyecto desarrollado por **Crearttech** y entregado al **CNA Centro Nacional de
 | Salida de audio | DAC integrado del Daisy Seed (jack de salida 3,5 mm) |
 | Controles | 3 teclas (grabar, play/pausa y reversa), 4 encoders rotativos con botón y 1 botón de borrado de efectos |
 
-La PCB de esta versión no lleva alimentación propia, amplificador ni LEDs. El esquemático está en `Schematic_DERBYSAMPL_CREARTTECH_CNAV2.pdf`.
+La PCB de esta versión no lleva alimentación propia, amplificador ni LEDs. El esquemático está en `Schematic_DERBYSAMPL_CREART.TECH_CNAV2.pdf`.
 
 ## Controles
 
@@ -54,12 +54,12 @@ DERBYSAMPL/
 ├── DERBYSAMPL.ino                # Programa principal (pines, pantalla, controles, audio callback)
 ├── sampler_engine.h           # Motor de audio (grabación, playback, overdub)
 ├── sampler_reverb.h           # Reverb estéreo de 8 líneas
-└── Schematic_DERBYSAMPL_CREARTTECH_CNAV2.pdf   # Esquemático V2: placa principal y placa de teclas
+└── Schematic_DERBYSAMPL_CREART.TECH_CNAV2.pdf   # Esquemático V2: placa principal y placa de teclas
 ```
 
 ## Electrónica 
 ## Esquemático 
-`Schematic_DERBYSAMPL_CREARTTECH_CNAV2.pdf` — esquemático de la placa principal visto desde atrás (lado de soldadura), con la forma de la PCB y una tabla de conexiones. Debajo incluye el esquemático de la placa de teclas.
+`Schematic_DERBYSAMPL_CREART.TECH_CNAV2.pdf` — esquemático de la placa principal visto desde atrás (lado de soldadura), con la forma de la PCB y una tabla de conexiones. Debajo incluye el esquemático de la placa de teclas.
 ## Tarjetas electrónicas PCB 
 ## Gerber 
 
@@ -89,7 +89,7 @@ Resumen (versiones probadas; las más nuevas pueden no funcionar):
 
 ## Desarrolladores
 
-**Crearttech**
+**Creart.Tech**
 - Andrés Melo
 - Kelly Melo
 - Rodrigo Aguilar
@@ -100,7 +100,7 @@ Resumen (versiones probadas; las más nuevas pueden no funcionar):
 - Jonathan Luengas
 - Gadiel Beltrán
 
-**Crearttech** — Bogotá, Colombia, 2026
+**Creart.Tech** — Bogotá, Colombia, 2026
 
 Proyecto entregado al **CNA Centro Nacional de las Artes Delia Zapata Olivella**, Bogotá, Colombia.
 

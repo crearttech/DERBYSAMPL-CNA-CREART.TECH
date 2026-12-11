@@ -1,6 +1,6 @@
 /*
  * DERBYSAMPL CNA - Programa principal
- * Crearttech · Centro Nacional de las Artes Delia Zapata Olivella
+ * Creart.Tech · Centro Nacional de las Artes Delia Zapata Olivella
  *
  * Looper de audio en tiempo real para la Daisy Seed. Graba hasta 10 s,
  * reproduce en bucle, sobregraba capas (overdub), reproduce en reversa y
