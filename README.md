@@ -90,8 +90,12 @@ Resumen (versiones probadas; las más nuevas pueden no funcionar):
 ## Desarrolladores
 
 **Crearttech**
-**En codesarrollo con el equipo de CENTRO NACIONAL DE LAS ARTES- Delia Zapata Olivella DELIA**
+- Andrés Melo
+- Kelly Melo
+- Rodrigo Aguilar
 
+**En codesarrollo con el equipo de CENTRO NACIONAL DE LAS ARTES- Delia Zapata Olivella DELIA**
+- Javier Beltrán
 
 **Crearttech** — Bogotá, Colombia, 2026
 
