@@ -2,7 +2,7 @@
 
 **Looper / Sampler de audio en tiempo real construido sobre Plataforma de desarrollo Daisy Seed.**
 
-SAMPLER es un dispositivo de audio portátil que permite grabar, reproducir, sobreponer capas (overdub) y manipular loops en tiempo real con efectos y control visual mediante pantalla TFT.
+DERBYSAMPL es un dispositivo de audio portátil que permite grabar, reproducir, sobreponer capas (overdub) y manipular loops en tiempo real con efectos y control visual mediante pantalla TFT.
 
 Proyecto desarrollado por **Crearttech** y entregado al **CNA Centro Nacional de las Artes Delia Zapata Olivella** en Bogotá, Colombia.
 
@@ -30,7 +30,7 @@ Proyecto desarrollado por **Crearttech** y entregado al **CNA Centro Nacional de
 | Salida de audio | DAC integrado del Daisy Seed (jack de salida 3,5 mm) |
 | Controles | 3 teclas (grabar, play/pausa y reversa), 4 encoders rotativos con botón y 1 botón de borrado de efectos |
 
-La PCB de esta versión no lleva alimentación propia, amplificador ni LEDs. El esquemático está en `Schematic_SAMPLER_CREARTTECH_CNAV2.pdf`.
+La PCB de esta versión no lleva alimentación propia, amplificador ni LEDs. El esquemático está en `Schematic_DERBYSAMPL_CREARTTECH_CNAV2.pdf`.
 
 ## Controles
 
@@ -50,16 +50,16 @@ El pulsador de cada encoder cambia el parámetro que controla.
 ## Estructura del Código
 
 ```
-Desarrollo-SAMPLER_CNA-CREART.TECH-v2/
-├── SAMPLER.ino                # Programa principal (pines, pantalla, controles, audio callback)
+DERBYSAMPL/
+├── DERBYSAMPL.ino                # Programa principal (pines, pantalla, controles, audio callback)
 ├── sampler_engine.h           # Motor de audio (grabación, playback, overdub)
 ├── sampler_reverb.h           # Reverb estéreo de 8 líneas
-└── Schematic_SAMPLER_CREARTTECH_CNAV2.pdf   # Esquemático V2: placa principal y placa de teclas
+└── Schematic_DERBYSAMPL_CREARTTECH_CNAV2.pdf   # Esquemático V2: placa principal y placa de teclas
 ```
 
 ## Electrónica 
 ## Esquemático 
-`Schematic_SAMPLER_CREARTTECH_CNAV2.pdf` — esquemático de la placa principal visto desde atrás (lado de soldadura), con la forma de la PCB y una tabla de conexiones. Debajo incluye el esquemático de la placa de teclas.
+`Schematic_DERBYSAMPL_CREARTTECH_CNAV2.pdf` — esquemático de la placa principal visto desde atrás (lado de soldadura), con la forma de la PCB y una tabla de conexiones. Debajo incluye el esquemático de la placa de teclas.
 ## Tarjetas electrónicas PCB 
 ## Gerber 
 
@@ -72,7 +72,7 @@ Desarrollo-SAMPLER_CNA-CREART.TECH-v2/
    - `DaisyDuino`
    - `Adafruit GFX Library`
    - `Adafruit ST7735`
-4. Copiar `SAMPLER.ino`, `sampler_engine.h` y `sampler_reverb.h` a una carpeta llamada `SAMPLER` (Arduino exige que la carpeta se llame igual que el `.ino`) y abrir `SAMPLER/SAMPLER.ino`
+4. Copiar `DERBYSAMPL.ino`, `sampler_engine.h` y `sampler_reverb.h` a una carpeta llamada `DERBYSAMPL` (Arduino exige que la carpeta se llame igual que el `.ino`) y abrir `DERBYSAMPL/DERBYSAMPL.ino`
 5. Seleccionar board **Daisy Seed** y el puerto correspondiente
 6. Compilar y subir
 

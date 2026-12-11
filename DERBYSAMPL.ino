@@ -1,5 +1,5 @@
 /*
- * SAMPLER CNA - Programa principal
+ * DERBYSAMPL CNA - Programa principal
  * Crearttech · Centro Nacional de las Artes Delia Zapata Olivella
  *
  * Looper de audio en tiempo real para la Daisy Seed. Graba hasta 10 s,
@@ -8,7 +8,7 @@
  * de onda, el estado y el valor de los encoders.
  *
  * Archivos:
- *   SAMPLER.ino        pines, pantalla, controles y audio
+ *   DERBYSAMPL.ino        pines, pantalla, controles y audio
  *   sampler_engine.h   motor del looper (grabar, reproducir, overdub)
  *   sampler_reverb.h   reverb de 8 líneas con tamaño de sala ajustable
  *
@@ -380,12 +380,16 @@ void drawBackground() {
 // Pantalla de arranque: título y barra de carga (progress de 0 a 1).
 void drawSplashScreen(float progress) {
   drawBackground();
-  const char* title = "SAMPLER";
+  const char* title = "DERBYSAMPL";
   int16_t x1, y1;
   uint16_t w, h;
   canvas->setFont(NULL);
   canvas->setTextSize(3);
   canvas->getTextBounds(title, 0, 0, &x1, &y1, &w, &h);
+  if (w > SCREEN_WIDTH - 8) {  // nombre largo: bajar a tamaño 2 para que quepa
+    canvas->setTextSize(2);
+    canvas->getTextBounds(title, 0, 0, &x1, &y1, &w, &h);
+  }
   int16_t cursor_x = (SCREEN_WIDTH - w) / 2;
   int bar_height = 8;
   int spacing = 12;
