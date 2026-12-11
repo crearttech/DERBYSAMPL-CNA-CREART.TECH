@@ -1,4 +1,4 @@
-# DESARROLLO DE DERBYSAMPL.I V2
+# DESARROLLO DE DERBYSAMPL V2
 
 **Looper / Sampler de audio en tiempo real construido sobre Plataforma de desarrollo Daisy Seed.**
 
@@ -94,7 +94,7 @@ Resumen (versiones probadas; las más nuevas pueden no funcionar):
 - Kelly Melo
 - Rodrigo Aguilar
 
-**En codesarrollo con el equipo de CENTRO NACIONAL DE LAS ARTES- Delia Zapata Olivella DELIA**
+**Equipo de mediación del CNA**
 - Javier Beltrán
 
 **Crearttech** — Bogotá, Colombia, 2026
