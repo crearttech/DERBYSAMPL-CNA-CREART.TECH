@@ -66,15 +66,26 @@ DERBYSAMPL/
 
 ## Instalación
 
-1. Instalar [Arduino IDE](https://www.arduino.cc/en/software)
-2. Instalar el board package **Electrosmith Daisy** desde el Board Manager
-3. Instalar las bibliotecas:
-   - `DaisyDuino`
-   - `Adafruit GFX Library`
-   - `Adafruit ST7735`
-4. Copiar `DERBYSAMPL.ino`, `sampler_engine.h` y `sampler_reverb.h` a una carpeta llamada `DERBYSAMPL` (Arduino exige que la carpeta se llame igual que el `.ino`) y abrir `DERBYSAMPL/DERBYSAMPL.ino`
-5. Seleccionar board **Daisy Seed** y el puerto correspondiente
-6. Compilar y subir
+**Guía completa en español, con capturas y pasos para Windows y Mac:** [Guía Instalación Daisy SEED - Sampler DERBYSAMPL (PDF)](Gu%C3%ADa%20Instalaci%C3%B3n%20Daisy%20SEED%20-%20Sampler%20DERBYSAMPL.pdf).
+
+Resumen (versiones probadas; las más nuevas pueden no funcionar):
+
+| Programa / librería | Versión |
+|---|---|
+| Arduino IDE | 2.3.6 |
+| STM32CubeProgrammer | 2.20.0 |
+| Placas *STM32 MCU based boards* | 2.11.0 (no usar 3.x) |
+| DaisyDuino | 1.7.0 |
+| Adafruit GFX Library | 1.12.6 (no usar 2.x) |
+| Adafruit ST7735 and ST7789 Library | 1.11.0 |
+
+1. Agregar la URL de placas `https://github.com/stm32duino/BoardManagerFiles/raw/main/package_stmicroelectronics_index.json` en **Archivo → Preferencias** e instalar **STM32 MCU based boards 2.11.0**.
+2. Instalar **STM32CubeProgrammer** (sin él, Arduino no puede cargar el código).
+3. Instalar las librerías de la tabla, con esas versiones.
+4. Copiar `DERBYSAMPL.ino`, `sampler_engine.h` y `sampler_reverb.h` a una carpeta llamada `DERBYSAMPL` (Arduino exige que la carpeta se llame igual que el `.ino`) y abrir `DERBYSAMPL/DERBYSAMPL.ino`.
+5. **Herramientas:** Placa **Generic STM32H7 Series**, Board part number **Daisy Seed**, Upload method **STM32CubeProgrammer (DFU)**.
+6. Poner la Daisy en modo carga (mantener **BOOT**, pulsar y soltar **RESET**, soltar **BOOT**) y pulsar **Subir**.
+7. Alternativa sin Arduino: cargar `firmware/DERBYSAMPL.bin` con el programador web <https://flash.daisy.audio/> (Chrome, pestaña **File Upload**).
 
 ## Desarrolladores
 
