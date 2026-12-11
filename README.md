@@ -96,6 +96,9 @@ Resumen (versiones probadas; las más nuevas pueden no funcionar):
 
 **Equipo de mediación del CNA**
 - Javier Beltrán
+- Lorena Moros
+- Jonathan Luengas
+- Gadiel Beltrán
 
 **Crearttech** — Bogotá, Colombia, 2026
 
