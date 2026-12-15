@@ -66,7 +66,7 @@ Carpeta [Electrónica](Electr%C3%B3nica):
 |---|---|
 | [01 Esquemático_DerbySampl](Electr%C3%B3nica/01%20Esquem%C3%A1tico_DerbySampl.pdf) | Esquemático de la placa madre, visto desde el lado de soldadura, con la forma de la PCB y la tabla de conexiones. Incluye el esquemático de la placa de teclas. |
 | [02 Lista de materiales (BOM)_DerbySampl](Electr%C3%B3nica/02%20Lista%20de%20materiales%20%28BOM%29_DerbySampl.pdf) | Lista de componentes de la placa madre, la placa de teclas y el case. |
-| [PCB / Placa madre](Electr%C3%B3nica/PCB/Placa%20madre) | `01 Capa superior` y `02 Capa inferior`: vistas de cada cara de la placa (la inferior lleva el logo del CNA). `03 Gerber`: archivos de fabricación de la PCB. |
+| [PCB / Placa madre](Electr%C3%B3nica/PCB/Placa%20madre) | `01 Capa superior` y `02 Capa inferior`: vistas de cada cara de la placa, ambas con el logo del CNA. `03 Gerber`: archivos de fabricación de la PCB. |
 | [PCB / Placa teclas](Electr%C3%B3nica/PCB/Placa%20teclas) | `01 Capa superior`, `02 Capa inferior` y `03 Gerber` de la placa de las 3 teclas. |
 
 ## Mecánica
