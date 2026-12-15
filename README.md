@@ -105,11 +105,6 @@ Los pasos para instalar el Arduino IDE, configurar la Daisy Seed y cargar el fir
 - **DaisyDuino**. *Librería de soporte para el ecosistema Daisy en Arduino*. [GitHub Repository](https://github.com/electro-smith/DaisyDuino).
 - **Adafruit Industries**. *Adafruit GFX Library*. [Documentation](https://learn.adafruit.com/adafruit-gfx-graphics-library).
 
-### Procesamiento Digital de Señales (DSP)
-- **Smith, S. W.** (1997). *The Scientist and Engineer's Guide to Digital Signal Processing*. California Technical Publishing.
-- **Pirkle, W. C.** (2012). *Designing Audio Effect Plug-ins in C++*. Focal Press.
-- **Zölzer, U.** (2011). *DAFX: Digital Audio Effects*. Wiley.
-
 ### Optimización y Algoritmos
 - **ARM**. *CMSIS DSP Software Library Documentation*. [ARM Developer](https://arm-software.github.io/CMSIS_5/DSP/html/index.html).
 - **D’Angelo, S., & Välimäki, V.** (2013). *Generalized Moog Ladder Filter*.
