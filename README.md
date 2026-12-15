@@ -104,10 +104,7 @@ Los pasos para instalar el Arduino IDE, configurar la Daisy Seed y cargar el fir
 - **Electro-Smith**. (2020). *Daisy Seed Datasheet & Wiki*. [Daisy Seed Documentation](https://www.electro-smith.com/daisy/daisy).
 - **DaisyDuino**. *Librería de soporte para el ecosistema Daisy en Arduino*. [GitHub Repository](https://github.com/electro-smith/DaisyDuino).
 - **Adafruit Industries**. *Adafruit GFX Library*. [Documentation](https://learn.adafruit.com/adafruit-gfx-graphics-library).
-
-### Optimización y Algoritmos
-- **ARM**. *CMSIS DSP Software Library Documentation*. [ARM Developer](https://arm-software.github.io/CMSIS_5/DSP/html/index.html).
-- **D’Angelo, S., & Välimäki, V.** (2013). *Generalized Moog Ladder Filter*.
+- **Adafruit Industries**. *Adafruit ST7735 and ST7789 Library*, controlador de la pantalla TFT. [GitHub Repository](https://github.com/adafruit/Adafruit-ST7735-Library).
 
 ---
 
