@@ -8,7 +8,7 @@
  * de onda, el estado y el valor de los encoders.
  *
  * Archivos:
- *   DERBYSAMPL.ino        pines, pantalla, controles y audio
+ *   DerbySampl.ino        pines, pantalla, controles y audio
  *   sampler_engine.h   motor del looper (grabar, reproducir, overdub)
  *   sampler_reverb.h   reverb de 8 líneas con tamaño de sala ajustable
  *
