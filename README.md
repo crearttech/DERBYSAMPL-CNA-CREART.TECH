@@ -83,55 +83,7 @@ Carpeta [Mecánica](Mec%C3%A1nica):
 
 ## Instalación (Arduino + Daisy Seed)
 
-Guía completa, con capturas: [Guía Instalación Daisy SEED - Sampler DERBYSAMPL](C%C3%B3digo%20de%20programaci%C3%B3n/Gu%C3%ADa%20Instalaci%C3%B3n%20Daisy%20SEED%20-%20Sampler%20DERBYSAMPL.pdf).
-
-Versiones probadas (las más nuevas pueden no funcionar):
-
-| Programa / librería | Versión |
-|---|---|
-| Arduino IDE | 2.3.6 |
-| STM32CubeProgrammer | 2.20.0 |
-| Placas *STM32 MCU based boards* | 2.11.0 (no use 3.x) |
-| DaisyDuino | 1.7.0 |
-| Adafruit GFX Library | 1.12.6 (no use 2.x) |
-| Adafruit ST7735 and ST7789 Library | 1.11.0 |
-
-1. En Arduino IDE, abra **Archivo > Preferencias**, agregue la URL de placas `https://github.com/stm32duino/BoardManagerFiles/raw/main/package_stmicroelectronics_index.json` e instale **STM32 MCU based boards 2.11.0**.
-2. Instale **STM32CubeProgrammer**. Sin él, Arduino no puede cargar el código.
-3. Instale las librerías de la tabla, con esas versiones.
-4. Descargue la carpeta `Código de programación/Firmware/DerbySampl` y abra `DerbySampl.ino`. Arduino exige que la carpeta se llame igual que el archivo `.ino`.
-5. En **Herramientas**, seleccione Placa **Generic STM32H7 Series**, Board part number **Daisy Seed** y Upload method **STM32CubeProgrammer (DFU)**.
-
-### Pasos adicionales para Mac (macOS con chip M)
-
-Cierre Arduino IDE antes de empezar y abra la aplicación **Terminal**.
-
-1. Cree el enlace a STM32_Programmer_CLI para que Arduino lo encuentre:
-
-```
-sudo mkdir -p /usr/local/bin && sudo ln -sf "/Applications/STMicroelectronics/STM32Cube/STM32CubeProgrammer/STM32CubeProgrammer.app/Contents/MacOs/bin/STM32_Programmer_CLI" /usr/local/bin/STM32_Programmer_CLI
-```
-
-2. Instale Homebrew, si aún no lo tiene:
-
-```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-
-3. Instale getopt (solo en Mac) y agréguelo a la ruta del sistema:
-
-```
-brew install gnu-getopt
-echo 'export PATH="/opt/homebrew/opt/gnu-getopt/bin:$PATH"' >> ~/.zshrc
-```
-
-4. Cierre Terminal y vuelva a abrir Arduino IDE.
-
-## Cargar el firmware
-
-**Windows:** ponga la Daisy Seed en modo carga (mantenga **BOOT**, pulse y suelte **RESET**, suelte **BOOT**) y pulse **Subir** en Arduino IDE.
-
-**Mac:** se recomienda cargar el archivo `.bin` de la carpeta [BIN](C%C3%B3digo%20de%20programaci%C3%B3n/BIN) con el programador web <https://flash.daisy.audio/>, en Google Chrome, pestaña **File Upload**. Ponga la Daisy Seed en modo carga de la misma forma antes de cargarlo. Este método también funciona en Windows.
+Los pasos para instalar el Arduino IDE, configurar la Daisy Seed y cargar el firmware, en Windows y en Mac, están en la guía: [Guía Instalación Daisy SEED - Sampler DERBYSAMPL](C%C3%B3digo%20de%20programaci%C3%B3n/Gu%C3%ADa%20Instalaci%C3%B3n%20Daisy%20SEED%20-%20Sampler%20DERBYSAMPL.pdf).
 
 ## Desarrolladores
 
